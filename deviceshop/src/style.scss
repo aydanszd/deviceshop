@@ -1,0 +1,17 @@
+@use "./scss/base/reset";
+@use "../src/scss/vendors/variables";
+@use "../src/scss/vendors/mixin";
+@use "../src/scss/vendors/extend";
+@use "./scss/base/common";
+@use "./scss/layout/footer/footer";
+@use "./scss/layout/header/header";
+@use "./scss/layout/main/blog";
+@use "./scss/layout/main/contacts";
+@use "./scss/layout/main/home";
+@use "./scss/layout/main/homed";
+@use "./scss/layout/main/ourstory";
+@use "./scss/layout/main/producdet";
+@use "./scss/layout/main/shop";
+@use "./scss/layout/responsive/mobil";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
